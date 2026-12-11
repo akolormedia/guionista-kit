@@ -3,9 +3,9 @@
   "name": "Screenwriting",
   "version": "1.0.0",
   "description": "Film, series and microdrama screenwriting kit with agents, commands, skills and a story bible.",
-  "author": "Bradbit",
+  "author": "Lukuma",
   "license": "MIT",
-  "minimumBradbit": "0.1.0-alpha.2",
+  "minimumLukuma": "0.1.0-alpha.4",
   "contributes": {
     "symbolSources": [
       {
@@ -38,7 +38,7 @@
   },
   "contents": [
     "AGENTS.md",
-    ".bradbit/",
+    ".lukuma/",
     "bible/",
     "structure/",
     "script/",
